@@ -14,10 +14,6 @@ I build full-stack applications and the AI features inside them, from database d
 Clinic management and electronic medical records, used by physiotherapy clinics and partners in 11 Indonesian cities.
 `Next.js` `FastAPI` `Express` `Vue 3` `PostgreSQL` `MySQL` · [Website](https://nestlabsid.com) · [Login portal](https://apps.nestlabsid.com)
 
-### [RehabGraph](case-studies/rehabgraph.md): explainable clinical recommender
-A knowledge-graph app that goes from diagnosis to functioning problems to interventions, and shows why.
-`Next.js` `TypeScript` `Neo4j driver` `Cypher` · [Live demo](https://rehabgraph.vercel.app) · [Video](https://youtu.be/Z2ahNeQyN-0) · [Code](https://github.com/indraekam/rehabgraph)
-
 ---
 
 ## AI and machine learning
