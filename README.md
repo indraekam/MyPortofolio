@@ -50,5 +50,5 @@ Projects I guided students through as a machine learning tutor (2022 – 2025).
 Source code and details of employer work are private.
 
 ## Education and research
-- B.Sc. Computer Science, Brawijaya University (2013 – 2017)
+- B.Sc. Computer Science, Brawijaya University (2013 – 2017), GPA 3.42 / 4.00
 - Thesis: genetic-algorithm optimisation of fuzzy membership functions for childhood autism diagnosis ([paper](https://repository.ub.ac.id/id/eprint/892/) · [code](https://github.com/indraekam/AlgoritmaGenetikaFuzzyTsukamoto))
